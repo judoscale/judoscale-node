@@ -2,9 +2,8 @@
 
 const Api = require('../src/api')
 const Config = require('../src/config')
-const fetch = require('node-fetch')
-
-jest.mock('node-fetch', () => jest.fn().mockResolvedValue({}))
+const fetch = jest.fn().mockResolvedValue({})
+global.fetch = fetch
 
 const api = new Api(new Config())
 

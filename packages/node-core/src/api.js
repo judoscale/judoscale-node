@@ -1,5 +1,3 @@
-const fetch = globalThis.fetch || require('node-fetch')
-
 const MAX_RETRIES = 3
 
 class Api {
