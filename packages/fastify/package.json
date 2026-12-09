@@ -3,6 +3,10 @@
   "version": "2.4.8",
   "description": "Fastify plugin for the Judoscale autoscaler",
   "main": "src/plugin.js",
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "test": "jest",
     "lint": "eslint ."

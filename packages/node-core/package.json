@@ -3,6 +3,10 @@
   "version": "2.6.1",
   "description": "Core dependencies for NodeJS packages for the Judoscale autoscaler",
   "main": "src/index.js",
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "test": "jest",
     "lint": "eslint ."
