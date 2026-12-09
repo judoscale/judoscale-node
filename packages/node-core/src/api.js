@@ -36,7 +36,7 @@ class Api {
   }
 
   _isTransientError(err) {
-    return err.name === 'TypeError' || err.name === 'AbortError' || err.name === 'TimeoutError'
+    return err.name === 'TypeError' || err.name === 'TimeoutError'
   }
 }
 

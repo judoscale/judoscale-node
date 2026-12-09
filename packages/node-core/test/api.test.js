@@ -30,8 +30,8 @@ describe('reportMetrics', () => {
     spy.mockRestore()
   })
 
-  test('Returns promise', () => {
-    expect(api.reportMetrics({})).resolves.toEqual({})
+  test('Returns promise', async () => {
+    await expect(api.reportMetrics({})).resolves.toEqual({})
   })
 })
 
