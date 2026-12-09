@@ -1,5 +1,3 @@
-const fetch = globalThis.fetch || require('node-fetch')
-
 const MAX_RETRIES = 3
 
 class Api {
@@ -38,7 +36,7 @@ class Api {
   }
 
   _isTransientError(err) {
-    return err.name === 'TypeError' || err.name === 'AbortError' || err.name === 'TimeoutError'
+    return err.name === 'TypeError' || err.name === 'TimeoutError'
   }
 }
 
