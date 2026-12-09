@@ -1,8 +1,8 @@
 {
-  "packages/node-core": "2.6.0",
-  "packages/express": "2.3.7",
-  "packages/fastify": "2.4.7",
-  "packages/bullmq": "2.3.0",
-  "packages/bull": "2.2.0",
-  "packages/nextjs": "2.0.4"
+  "packages/node-core": "2.6.1",
+  "packages/express": "2.3.8",
+  "packages/fastify": "2.4.8",
+  "packages/bullmq": "2.3.1",
+  "packages/bull": "2.2.1",
+  "packages/nextjs": "2.0.5"
 }

@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.1](https://github.com/judoscale/judoscale-node/compare/judoscale-node-core-v2.6.0...judoscale-node-core-v2.6.1) (2026-12-09)
+
+
+### Bug Fixes
+
+* **node-core:** drop node-fetch in favor of the global fetch ([#131](https://github.com/judoscale/judoscale-node/issues/131)) ([715f11e](https://github.com/judoscale/judoscale-node/commit/715f11e984c96c84c1ed72ee9ad107b15e7921b0))
+
 ## [2.6.0](https://github.com/judoscale/judoscale-node/compare/judoscale-node-core-v2.5.6...judoscale-node-core-v2.6.0) (2026-11-13)
 
 
