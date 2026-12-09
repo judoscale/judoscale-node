@@ -3,6 +3,10 @@
   "version": "2.3.1",
   "description": "BullMQ package for the Judoscale autoscaler",
   "main": "src/index.js",
+  "files": [
+    "src",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "test": "jest",
     "lint": "eslint ."

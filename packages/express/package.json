@@ -3,6 +3,11 @@
   "version": "2.3.8",
   "description": "ExpressJS package for the Judoscale autoscaler",
   "main": "src/index.js",
+  "files": [
+    "src",
+    "!src/test",
+    "CHANGELOG.md"
+  ],
   "scripts": {
     "test": "jest",
     "lint": "eslint ."
