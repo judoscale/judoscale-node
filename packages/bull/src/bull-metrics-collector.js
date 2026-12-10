@@ -2,18 +2,9 @@ const Redis = require('ioredis')
 const Queue = require('bull')
 const { Metric, WorkerMetricsCollector } = require('judoscale-node-core')
 
-// Keep track of all instances so we can close connections on process exit
-const collectors = []
-process.on('exit', async () => {
-  for (const collector of collectors) {
-    await collector.closeAllQueues()
-  }
-})
-
 class BullMetricsCollector extends WorkerMetricsCollector {
   constructor(config = {}) {
     super('Bull', config)
-    collectors.push(this)
     this.queues = new Map()
   }
 
