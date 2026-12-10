@@ -3,6 +3,6 @@
   "packages/express": "2.3.8",
   "packages/fastify": "2.4.8",
   "packages/bullmq": "2.3.1",
-  "packages/bull": "2.2.1",
+  "packages/bull": "2.2.2",
   "packages/nextjs": "2.0.5"
 }
