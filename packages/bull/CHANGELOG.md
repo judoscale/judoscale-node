@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.2.2](https://github.com/judoscale/judoscale-node/compare/judoscale-bull-v2.2.1...judoscale-bull-v2.2.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* **bull:** remove broken process exit handler ([#134](https://github.com/judoscale/judoscale-node/issues/134)) ([371b3e1](https://github.com/judoscale/judoscale-node/commit/371b3e1f84561ea8031f8292a97150c8016f8a59))
+
 ## [2.2.1](https://github.com/judoscale/judoscale-node/compare/judoscale-bull-v2.2.0...judoscale-bull-v2.2.1) (2026-12-09)
 
 

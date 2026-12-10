@@ -1,6 +1,6 @@
 {
   "name": "judoscale-bull",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "description": "Bull package for the Judoscale autoscaler",
   "main": "src/index.js",
   "files": [
