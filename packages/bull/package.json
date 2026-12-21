@@ -1,6 +1,6 @@
 {
   "name": "judoscale-bull",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "description": "Bull package for the Judoscale autoscaler",
   "main": "src/index.js",
   "files": [
@@ -34,7 +34,7 @@
   },
   "homepage": "https://github.com/judoscale/judoscale-node#readme",
   "dependencies": {
-    "judoscale-node-core": "2.6.1"
+    "judoscale-node-core": "2.6.2"
   },
   "devDependencies": {
     "jest": "^29.7.0"
