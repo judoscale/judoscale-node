@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.3.9](https://github.com/judoscale/judoscale-node/compare/judoscale-express-v2.3.8...judoscale-express-v2.3.9) (2026-12-21)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * judoscale-node-core bumped from 2.6.1 to 2.6.2
+
 ## [2.3.8](https://github.com/judoscale/judoscale-node/compare/judoscale-express-v2.3.7...judoscale-express-v2.3.8) (2026-12-09)
 
 

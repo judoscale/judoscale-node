@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.4.9](https://github.com/judoscale/judoscale-node/compare/judoscale-fastify-v2.4.8...judoscale-fastify-v2.4.9) (2026-12-21)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * judoscale-node-core bumped from 2.6.1 to 2.6.2
+
 ## [2.4.8](https://github.com/judoscale/judoscale-node/compare/judoscale-fastify-v2.4.7...judoscale-fastify-v2.4.8) (2026-12-09)
 
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.2](https://github.com/judoscale/judoscale-node/compare/judoscale-node-core-v2.6.1...judoscale-node-core-v2.6.2) (2026-12-21)
+
+
+### Bug Fixes
+
+* include booted_at metadata with every report ([#136](https://github.com/judoscale/judoscale-node/issues/136)) ([55cc6e3](https://github.com/judoscale/judoscale-node/commit/55cc6e31e93ef90acc3663ede5181057fe2aaad5))
+
 ## [2.6.1](https://github.com/judoscale/judoscale-node/compare/judoscale-node-core-v2.6.0...judoscale-node-core-v2.6.1) (2026-12-09)
 
 

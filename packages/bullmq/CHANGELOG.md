@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.3.2](https://github.com/judoscale/judoscale-node/compare/judoscale-bullmq-v2.3.1...judoscale-bullmq-v2.3.2) (2026-12-21)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * judoscale-node-core bumped from 2.6.1 to 2.6.2
+
 ## [2.3.1](https://github.com/judoscale/judoscale-node/compare/judoscale-bullmq-v2.3.0...judoscale-bullmq-v2.3.1) (2026-12-09)
 
 
