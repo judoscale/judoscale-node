@@ -1,5 +1,6 @@
-/* global test, expect, describe */
+/* global test, expect, describe, jest */
 
+const Api = require('../src/api')
 const MetricsStore = require('../src/metrics-store')
 const Platform = require('../src/platform')
 const Reporter = require('../src/reporter')
@@ -54,5 +55,21 @@ describe('Reporter', () => {
 
     expect(reporter.hasStarted()).toEqual(true)
     expect(logs).toContain('[Judoscale] Reporter not started: in an ephemeral container')
+  })
+
+  test('reports the time the reporter started', async () => {
+    jest.spyOn(Date, 'now').mockReturnValue(1766340000999)
+    const reportMetrics = jest.spyOn(Api.prototype, 'reportMetrics').mockResolvedValue()
+    // An ephemeral platform returns before the reporting loop starts, so we can call report() directly.
+    const { config } = configFor(new Platform.Heroku('run.1'))
+    config.logger.debug = () => {}
+    const reporter = new Reporter()
+
+    reporter.start(config, [])
+    Date.now.mockReturnValue(1766340060999)
+    await reporter.report([], config)
+    jest.restoreAllMocks()
+
+    expect(reportMetrics.mock.calls[0][0].metadata).toEqual({ booted_at: 1766340000 })
   })
 })
