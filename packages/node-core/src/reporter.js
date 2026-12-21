@@ -11,6 +11,7 @@ class Reporter {
   start(config, adapters) {
     if (!this.hasStarted()) {
       this.started = true
+      this.bootedAt = Math.floor(Date.now() / 1000)
 
       if (!config.api_base_url) {
         config.logger.info(`[Judoscale] Reporter not started: JUDOSCALE_URL is not set`)
@@ -49,7 +50,7 @@ class Reporter {
   async report(adapters, config) {
     const collectors = this.activeCollectors(adapters, config)
     const metrics = (await Promise.all(collectors.map((collector) => collector.collect()))).flat()
-    const report = new Report(adapters, config, metrics)
+    const report = new Report(adapters, config, metrics, this.bootedAt)
     config.logger.info(`[Judoscale] Reporting ${report.metrics.length} metrics`)
 
     new Api(config)
