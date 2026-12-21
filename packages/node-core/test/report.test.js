@@ -7,7 +7,7 @@ const Platform = require('../src/platform')
 const adapter = { identifier: 'some-adapter' }
 const exampleConfig = { platform: new Platform.Heroku('web.007') }
 const metric = new Metric('some-identifier', new Date(), '1234')
-const report = new Report([adapter], exampleConfig, [metric])
+const report = new Report([adapter], exampleConfig, [metric], 1766340000)
 
 describe('payload', () => {
   const payload = report.payload()
@@ -26,6 +26,10 @@ describe('payload', () => {
 
   test('adapters with property value', () => {
     expect(payload.adapters['some-adapter']).toEqual({})
+  })
+
+  test('metadata with booted_at', () => {
+    expect(payload.metadata).toEqual({ booted_at: 1766340000 })
   })
 
   test('config with property value', () => {

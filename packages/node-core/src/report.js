@@ -1,8 +1,9 @@
 class Report {
-  constructor(adapters, config, metrics = []) {
+  constructor(adapters, config, metrics = [], bootedAt = null) {
     this.adapters = adapters
     this.config = config
     this.metrics = metrics
+    this.bootedAt = bootedAt
   }
 
   payload() {
@@ -26,6 +27,9 @@ class Report {
         metric.identifier,
         metric.queueName,
       ]),
+      metadata: {
+        booted_at: this.bootedAt,
+      },
     }
   }
 }
