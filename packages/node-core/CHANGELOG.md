@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.6.3](https://github.com/judoscale/judoscale-node/compare/judoscale-node-core-v2.6.2...judoscale-node-core-v2.6.3) (2026-12-28)
+
+
+### Bug Fixes
+
+* treat Heroku and Scalingo instances with digits in the process type as redundant ([#138](https://github.com/judoscale/judoscale-node/issues/138)) ([36c0261](https://github.com/judoscale/judoscale-node/commit/36c02612927e88fc43479a5c738e6a2bbe35c478))
+
 ## [2.6.2](https://github.com/judoscale/judoscale-node/compare/judoscale-node-core-v2.6.1...judoscale-node-core-v2.6.2) (2026-12-21)
 
 

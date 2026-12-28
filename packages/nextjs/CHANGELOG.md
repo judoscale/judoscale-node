@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.7](https://github.com/judoscale/judoscale-node/compare/judoscale-nextjs-v2.0.6...judoscale-nextjs-v2.0.7) (2026-12-28)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * judoscale-node-core bumped from 2.6.2 to 2.6.3
+
 ## [2.0.6](https://github.com/judoscale/judoscale-node/compare/judoscale-nextjs-v2.0.5...judoscale-nextjs-v2.0.6) (2026-12-21)
 
 
