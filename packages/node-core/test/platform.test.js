@@ -32,6 +32,11 @@ describe('Platform', () => {
     expect(new Platform.Scalingo('web-2').redundantInstance()).toEqual(true)
     expect(new Platform.Heroku('web.1000').redundantInstance()).toEqual(true)
     expect(new Platform.Scalingo('worker-1024').redundantInstance()).toEqual(true)
+    expect(new Platform.Heroku('worker_5s.1').redundantInstance()).toEqual(false)
+    expect(new Platform.Heroku('worker_5s.2').redundantInstance()).toEqual(true)
+    expect(new Platform.Heroku('worker2.3').redundantInstance()).toEqual(true)
+    expect(new Platform.Scalingo('worker_5s-1').redundantInstance()).toEqual(false)
+    expect(new Platform.Scalingo('worker2-3').redundantInstance()).toEqual(true)
   })
 
   test('never treats opaque-id platforms as redundant', () => {

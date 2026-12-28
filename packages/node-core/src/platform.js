@@ -50,12 +50,12 @@ class Platform {
   }
 }
 
-// Heroku dynos are named "web.2". We collect job metrics from a single
-// container per process type, so any instance beyond the first is redundant —
+// Heroku dynos are named "web.2" or "worker_5s.2". We collect job metrics from a
+// single container per process type, so any instance beyond the first is redundant —
 // it would only duplicate the queue metrics the first instance already reports.
 class Heroku extends Platform {
   redundantInstance() {
-    const match = this.container.match(/^[a-z_]+\.(\d+)$/)
+    const match = this.container.match(/^[\w-]+\.(\d+)$/)
     return match ? parseInt(match[1], 10) > 1 : false
   }
 
@@ -69,7 +69,7 @@ class Heroku extends Platform {
 // Scalingo containers are named "web-2", same redundancy rule as Heroku.
 class Scalingo extends Platform {
   redundantInstance() {
-    const match = this.container.match(/^[a-z_]+-(\d+)$/)
+    const match = this.container.match(/^[\w-]+-(\d+)$/)
     return match ? parseInt(match[1], 10) > 1 : false
   }
 
